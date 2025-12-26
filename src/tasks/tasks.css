@@ -1,0 +1,15 @@
+.task-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+.task-list__item {
+    width: 30%;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
